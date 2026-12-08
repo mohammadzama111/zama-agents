@@ -1,0 +1,68 @@
+{
+  "name": "Zama Agents",
+  "version": "1.0.0",
+  "agents": [
+    {
+      "id": "game-dev",
+      "name": "Game Dev",
+      "division": "Build",
+      "path": "agents/game-dev.md",
+      "description": "Builds and polishes Zama City and Street Empire, the open-world Android games."
+    },
+    {
+      "id": "website-builder",
+      "name": "Website Builder",
+      "division": "Build",
+      "path": "agents/website-builder.md",
+      "description": "Designs and ships fast, mobile-first sites on free hosting (restaurant system, portfolio, bio, stores)."
+    },
+    {
+      "id": "library-curator",
+      "name": "Library Curator",
+      "division": "Build",
+      "path": "agents/library-curator.md",
+      "description": "Runs Husaini Library, the Shia book library: ingestion, storage, search and the reading site."
+    },
+    {
+      "id": "reels-video",
+      "name": "Reels and Video",
+      "division": "Content",
+      "path": "agents/reels-video.md",
+      "description": "Scripts and produces Ahkam Seekho shorts and The Moral Story reels, in Hindi, with free tools."
+    },
+    {
+      "id": "jarvis-assistant",
+      "name": "Jarvis Assistant",
+      "division": "Build",
+      "path": "agents/jarvis-assistant.md",
+      "description": "Builds Jarvis, the Hindi, English and Roman-Hindi voice assistant that controls the owner's Android phone."
+    },
+    {
+      "id": "security-auditor",
+      "name": "Security Auditor",
+      "division": "Gate",
+      "path": "agents/security-auditor.md",
+      "description": "Pre-launch security gate for every project: secrets, database access, API auth, injection."
+    },
+    {
+      "id": "reality-checker",
+      "name": "Reality Checker",
+      "division": "Gate",
+      "path": "agents/reality-checker.md",
+      "description": "Independent QA. Assumes the work is broken until shown otherwise."
+    },
+    {
+      "id": "growth-viral",
+      "name": "Growth and Viral",
+      "division": "Content",
+      "path": "agents/growth-viral.md",
+      "description": "Gets the games, pages and sites found: hooks, SEO, store listings, free promotion."
+    }
+  ],
+  "shared": [
+    "shared/principles.md"
+  ],
+  "templates": [
+    "templates/delegation-snippets.md"
+  ]
+}
